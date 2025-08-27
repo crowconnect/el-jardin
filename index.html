@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Metaetiquetas mejoradas para SEO -->
+    <title>El Jardín | Comida Venezolana-Mexicana | Restaurante Fusión</title>
+    <meta name="description" content="Disfruta de la auténtica fusión de sabores venezolanos y mexicanos en El Jardín. Arepas, tacos, pabellón y más en un ambiente acogedor.">
+    <meta name="keywords" content="comida venezolana, comida mexicana, restaurante, arepas, tacos, pabellón, tequeños, Lerma de Villada">
+    <meta name="author" content="El Jardín Restaurante">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="El Jardín | Comida Venezolana-Mexicana">
+    <meta property="og:description" content="Fusión de sabores venezolanos y mexicanos en un ambiente acogedor.">
+    <meta property="og:image" content="https://tudominio.com/images/logo_jardin.jpeg">
+    <meta property="og:url" content="https://tudominio.com">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="El Jardín | Comida Venezolana-Mexicana">
+    <meta name="twitter:description" content="Fusión de sabores venezolanos y mexicanos en un ambiente acogedor.">
+    <meta name="twitter:image" content="https://tudominio.com/images/logo_jardin.jpeg">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables de colores actualizadas */
+        :root {
+            --verde: #2E8B57;
+            --verde-oscuro: #1d5c3a;
+            --amarillo: #FFD700;
+            --amarillo-oscuro: #d4b300;
+            --rojo: #DC143C;
+            --rojo-oscuro: #a50d2d;
+            --naranja: #FF8C00;
+            --naranja-oscuro: #cc7000;
+            --blanco: #FFFFFF;
+            --crema: #FFF8EE;
+            --gris-oscuro: #333333;
+            --gris-medio: #666666;
+            --gris-claro: #F4F4F4;
+            --sombra: 0 10px 25px rgba(0, 0, 0, 0.08);
+            --sombra-suave: 0 5px 15px rgba(0, 0, 0, 0.05);
+            --transicion: all 0.3s ease;
+        }
+        
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth; /* Scroll suave nativo para navegadores modernos */
+        }
+        
+        body {
+            background-color: var(--crema);
+            color: var(--gris-oscuro);
+            line-height: 1.6;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header y navegación - MEJORADO */
+        header {
+            background: linear-gradient(to right, var(--verde), var(--amarillo));
+            padding: 15px 0;
+            box-shadow: var(--sombra-suave);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transicion);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            transition: var(--transicion);
+        }
+        
+        .logo-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            padding: 5px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.5);
+            transition: var(--transicion);
+        }
+        
+        .logo-wrapper:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 0 3px var(--blanco), 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+        
+        .logo-img {
+            width: 65px;
+            height: 65px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid var(--blanco);
+            transition: var(--transicion);
+        }
+        
+        .logo-text {
+            margin-left: 15px;
+        }
+        
+        .logo h1 {
+            color: var(--blanco);
+            font-size: 2rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+            letter-spacing: 0.5px;
+            transition: var(--transicion);
+        }
+        
+        .logo span {
+            color: var(--rojo);
+            position: relative;
+        }
+        
+        .logo span::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--blanco);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        
+        .logo:hover span::after {
+            transform: scaleX(1);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav ul li a {
+            color: var(--blanco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transicion);
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--blanco);
+            transition: width 0.3s ease;
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        nav ul li a:hover {
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+        }
+        
+        /* Hero Section - MEJORADO */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/fachada_jardin.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--blanco);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, transparent 30%, rgba(0, 0, 0, 0.7));
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 0 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .hero-content h2 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+            line-height: 1.2;
+        }
+        
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--rojo);
+            color: var(--blanco);
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transicion);
+            box-shadow: 0 4px 15px rgba(220, 20, 60, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+        
+        .btn:hover {
+            background: var(--rojo-oscuro);
+            transform: translateY(-3px);
+            box-shadow: 0 7px 20px rgba(220, 20, 60, 0.4);
+        }
+        
+        .btn:hover::before {
+            left: 100%;
+        }
+        
+        /* Secciones generales */
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.8rem;
+            color: var(--verde);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, var(--amarillo), var(--naranja));
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--gris-medio);
+            max-width: 700px;
+            margin: 15px auto 0;
+            font-size: 1.1rem;
+        }
+        
+        /* Sobre Nosotros - MEJORADO */
+        .about {
+            background-color: var(--blanco);
+            position: relative;
+        }
+        
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill-opacity="0.02" fill="%232E8B57" width="10" height="10"/></svg>');
+            z-index: 0;
+        }
+        
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            padding-right: 40px;
+            padding-left: 20px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicion);
+        }
+        
+        .about-image:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Menú - MEJORADO */
+        .menu {
+            background-color: var(--gris-claro);
+        }
+        
+        .menu-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .menu-item {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--sombra-suave);
+            transition: var(--transicion);
+            background: white;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .menu-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .menu-item:hover img {
+            transform: scale(1.08);
+        }
+        
+        .menu-item-number {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, var(--verde), var(--verde-oscuro));
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .menu-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.95);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .menu-modal.active {
+            display: flex;
+            opacity: 1;
+        }
+        
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+        
+        .modal-content img {
+            max-width: 100%;
+            max-height: 90vh;
+            border-radius: 10px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: -45px;
+            right: 0;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            transition: var(--transicion);
+        }
+        
+        .close-modal:hover {
+            color: var(--amarillo);
+        }
+        
+        .modal-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+        
+        .modal-btn {
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            transition: var(--transicion);
+            backdrop-filter: blur(5px);
+        }
+        
+        .modal-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .menu-instructions {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--gris-medio);
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+        
+        /* Galería - MEJORADA (sin lightbox) */
+        .gallery {
+            background-color: var(--blanco);
+        }
+        
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            height: 280px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--sombra-suave);
+            transition: var(--transicion);
+            position: relative;
+            cursor: default; /* Cambiado a default para que no parezca clickeable */
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent);
+            opacity: 0;
+            transition: var(--transicion);
+        }
+        
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+        
+        /* Contacto y ubicación - MEJORADO */
+        .contact {
+            background-color: var(--gris-claro);
+        }
+        
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        
+        .contact-info, .map {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .contact-info h3 {
+            color: var(--verde);
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+        }
+        
+        .contact-details {
+            margin-bottom: 35px;
+        }
+        
+        .contact-details p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+        
+        .contact-details i {
+            color: var(--verde);
+            margin-right: 12px;
+            font-size: 1.2rem;
+            width: 25px;
+        }
+        
+        .hours h4 {
+            color: var(--verde);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .hours p {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .map iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: var(--sombra);
+        }
+        
+        /* Footer - MEJORADO */
+        footer {
+            background: linear-gradient(to right, var(--verde), var(--verde-oscuro));
+            color: var(--blanco);
+            padding: 60px 0 20px;
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h3 {
+            color: var(--amarillo);
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 12px;
+            font-size: 1.5rem;
+        }
+        
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--rojo);
+            border-radius: 2px;
+        }
+        
+        .footer-section p, .footer-section a {
+            margin-bottom: 12px;
+            display: block;
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: var(--transicion);
+            font-size: 1.05rem;
+        }
+        
+        .footer-section a:hover {
+            color: var(--amarillo);
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            background: rgba(255, 255, 255, 0.1);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transicion);
+            backdrop-filter: blur(5px);
+        }
+        
+        .social-links a:hover {
+            background: var(--amarillo);
+            transform: translateY(-5px);
+            color: var(--gris-oscuro);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            margin-top: 20px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        /* Animaciones */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Estilos para imágenes optimizadas */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        /* Responsive - MEJORADO */
+        @media (max-width: 992px) {
+            .hero-content h2 {
+                font-size: 2.8rem;
+            }
+            
+            .about-text {
+                padding-right: 0;
+                margin-bottom: 40px;
+            }
+            
+            .contact-container, .footer-container {
+                gap: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            header {
+                padding: 12px 0;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .logo {
+                margin-bottom: 15px;
+            }
+            
+            .logo-text {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            
+            .hero {
+                height: 70vh;
+                background-attachment: scroll;
+            }
+            
+            .hero-content h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .menu-gallery {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .gallery-container {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+            
+            .gallery-item {
+                height: 220px;
+            }
+            
+            .modal-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+            
+            .close-modal {
+                top: -35px;
+                font-size: 35px;
+            }
+            
+            .map iframe {
+                height: 300px;
+            }
+            
+            .footer-section {
+                text-align: center;
+            }
+            
+            .footer-section h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo h1 {
+                font-size: 1.7rem;
+            }
+            
+            .logo-img {
+                width: 55px;
+                height: 55px;
+            }
+            
+            .hero-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 12px 30px;
+                font-size: 1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-wrapper">
+                    <!-- Imagen optimizada con dimensiones explícitas y descripción apropiada -->
+                    <img src="images/logo_jardin.jpeg" alt="Logo El Jardín - Restaurante de comida venezolana y mexicana" class="logo-img" width="65" height="65">
+                </div>
+                <div class="logo-text">
+                    <h1>El <span>Jardín</span></h1>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-content">
+            <h2>Sabores de Venezuela y México en un mismo lugar</h2>
+            <p>Disfruta de la auténtica fusión de sabores que te transportarán a los mejores lugares de ambos países.</p>
+            <a href="#menu" class="btn">Ver Menú</a>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="section-title">
+                <h2>Sobre Nosotros</h2>
+                <p>Conoce la historia detrás de nuestra pasión por la fusión culinaria</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>El Jardín nace de la pasión por dos gastronomías vibrantes y llenas de sabor: la venezolana y la mexicana. Nuestro objetivo es brindar una experiencia culinaria única donde los sabores auténticos se fusionan armoniosamente.</p>
+                    <p>Nuestros chefs, expertos en ambas tradiciones culinarias, han creado un menú que respeta las recetas tradicionales mientras innova con creativas combinaciones que deleitarán tu paladar.</p>
+                    <p>En un ambiente acogedor y familiar, te invitamos a descubrir el "jardín" de sabores que hemos cultivado para ti.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Imagen optimizada con dimensiones explícitas y descripción apropiada -->
+                    <img src="images/nosotros_jardin.jpeg" alt="Interior del restaurante El Jardín - Ambiente acogedor" width="600" height="400">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Menú</h2>
+                <p>Descubre nuestra exquisita fusión de sabores venezolanos y mexicanos</p>
+            </div>
+            
+            <div class="menu-gallery">
+                <div class="menu-item">
+                    <div class="menu-item-number">1</div>
+                    <!-- Imágenes optimizadas con dimensiones explícitas y descripción apropiada -->
+                    <img src="images/menu_jardin1.jpeg" alt="Menú El Jardín página 1 - Especialidades venezolanas y mexicanas" width="400" height="250">
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-number">2</div>
+                    <img src="images/menu_jardin2.jpeg" alt="Menú El Jardín página 2 - Platos principales" width="400" height="250">
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-number">3</div>
+                    <img src="images/menu_jardin3.jpeg" alt="Menú El Jardín página 3 - Bebidas y postres" width="400" height="250">
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-number">4</div>
+                    <img src="images/menu_jardin4.jpeg" alt="Menú El Jardín página 4 - Combos especiales" width="400" height="250">
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-number">5</div>
+                    <img src="images/menu_jardin5.jpeg" alt="Menú El Jardín página 5 - Promociones" width="400" height="250">
+                </div>
+            </div>
+            
+            <p class="menu-instructions">Haz clic en cualquier imagen para verla en tamaño completo</p>
+        </div>
+    </section>
+
+    <!-- Modal para vista ampliada del menú -->
+    <div class="menu-modal" id="menuModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="Vista ampliada del menú">
+            <div class="modal-nav">
+                <div class="modal-btn prev-modal"><i class="fas fa-chevron-left"></i></div>
+                <div class="modal-btn next-modal"><i class="fas fa-chevron-right"></i></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Galería -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galería</h2>
+                <p>Un vistazo a nuestros platos y ambiente</p>
+            </div>
+            <div class="gallery-container">
+                <!-- Galería sin lightbox - imágenes no se abren en pantalla completa -->
+                <div class="gallery-item">
+                    <img src="images/p1.jpeg" alt="Plato especial de la casa - Fusión venezolana-mexicana" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p2.jpeg" alt="Arepas venezolanas con rellenos tradicionales" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p3.jpeg" alt="Tacos mexicanos al estilo tradicional" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p4.jpeg" alt="Pabellón criollo venezolano" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p5.jpeg" alt="Tequeños - Aperitivos venezolanos" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p6.jpeg" alt="Ceviche mexicano fresco" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p7.jpeg" alt="Postres tradicionales" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p8.jpeg" alt="Bebidas refrescantes" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p9.jpeg" alt="Ambiente del restaurante" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p10.jpeg" alt="Decoración temática" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p11.jpeg" alt="Eventos especiales" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p12.jpeg" alt="Zona de comedor" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p13.jpeg" alt="Bar con bebidas tradicionales" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p14.jpeg" alt="Plato del día" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p15.jpeg" alt="Comida para llevar" width="300" height="280">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/p16.jpeg" alt="Chefs en acción" width="300" height="280">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contacto y Ubicación</h2>
+                <p>Ven a visitarnos o ponte en contacto para reservaciones</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Dirección:</strong> Av Miguel Hidalgo 82, El panteón, 52005 Lerma de Villada, Méx.</p>
+                        <p><i class="fas fa-phone"></i> <strong>Teléfono:</strong> 55 7440 1359</p>
+                    </div>
+                    <div class="hours">
+                        <h4>Horario de Atención</h4>
+                        <p><i class="far fa-clock"></i> Martes a Jueves: 2:00 pm - 8:30 pm</p>
+                        <p><i class="far fa-clock"></i> Viernes y Sábado: 2:00 pm - 10:00 pm</p>
+                        <p><i class="far fa-clock"></i> Domingo: 11:00 am - 3:30 pm</p>
+                    </div>
+                </div>
+                <div class="map">
+                    <!-- Mapa actualizado con la ubicación correcta -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3766.218835087722!2d-99.512466925477!3d19.28425358280924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cdf0cfc1c1f0a5%3A0x7e2d35e1e7e3c7b2!2sAv%20Miguel%20Hidalgo%2082%2C%20El%20Pante%C3%B3n%2C%2052005%20Lerma%20de%20Villada%2C%20M%C3%A9x.!5e0!3m2!1ses!2smx!4v1691526400000!5m2!1ses!2smx" width="100%" height="300" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-section">
+                <h3>El Jardín</h3>
+                <p>Fusión de sabores venezolanos y mexicanos en un ambiente acogedor y familiar.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#menu">Menú</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contáctanos</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av Miguel Hidalgo 82, El panteón, 52005 Lerma de Villada, Méx.</p>
+                <p><i class="fas fa-phone"></i> Tel: 55 7440 1359</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/19FaQv7tCv/?mibextid=wwXIfr" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/eljardin.venezolano?igsh=MWhqMmlsdGp3Ym5lYw%3D%3D&utm_source=qr" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2023 El Jardín - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuItems = document.querySelectorAll('.menu-item');
+            const modal = document.getElementById('menuModal');
+            const modalImage = document.getElementById('modalImage');
+            const closeModal = document.querySelector('.close-modal');
+            const prevBtn = document.querySelector('.prev-modal');
+            const nextBtn = document.querySelector('.next-modal');
+            
+            let currentImageIndex = 0;
+            const totalImages = menuItems.length;
+            
+            // Abrir modal al hacer clic en una imagen del menú
+            menuItems.forEach((item, index) => {
+                item.addEventListener('click', () => {
+                    currentImageIndex = index;
+                    updateModalImage();
+                    modal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+            
+            // Cerrar modal
+            closeModal.addEventListener('click', () => {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+            
+            // Cerrar modal al hacer clic fuera de la imagen
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+            
+            // Navegación con botones
+            prevBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                currentImageIndex = (currentImageIndex > 0) ? currentImageIndex - 1 : totalImages - 1;
+                updateModalImage();
+            });
+            
+            nextBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                currentImageIndex = (currentImageIndex < totalImages - 1) ? currentImageIndex + 1 : 0;
+                updateModalImage();
+            });
+            
+            // Navegación con teclado
+            document.addEventListener('keydown', (e) => {
+                if (modal.classList.contains('active')) {
+                    if (e.key === 'ArrowLeft') {
+                        currentImageIndex = (currentImageIndex > 0) ? currentImageIndex - 1 : totalImages - 1;
+                        updateModalImage();
+                    } else if (e.key === 'ArrowRight') {
+                        currentImageIndex = (currentImageIndex < totalImages - 1) ? currentImageIndex + 1 : 0;
+                        updateModalImage();
+                    } else if (e.key === 'Escape') {
+                        modal.classList.remove('active');
+                        document.body.style.overflow = 'auto';
+                    }
+                }
+            });
+            
+            // Actualizar imagen en el modal
+            function updateModalImage() {
+                const imageSrc = menuItems[currentImageIndex].querySelector('img').src;
+                modalImage.src = imageSrc;
+                modalImage.alt = `Menú El Jardín página ${currentImageIndex + 1}`;
+            }
+            
+            // Polyfill para scroll suave en navegadores antiguos
+            if (!('scrollBehavior' in document.documentElement.style)) {
+                const scrollToElement = function(element) {
+                    const target = document.querySelector(element.getAttribute('href'));
+                    if (target) {
+                        window.scrollTo({
+                            top: target.offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                };
+                
+                // Aplicar a todos los enlaces internos
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        scrollToElement(this);
+                    });
+                });
+            }
+            
+            // Prevenir que las imágenes de la galería se abran en pantalla completa
+            document.querySelectorAll('.gallery-item img').forEach(img => {
+                img.addEventListener('click', (e) => {
+                    e.stopPropagation(); // Prevenir cualquier acción al hacer clic
+                });
+            });
+        });
+    </script>
+</body>
+</html>
